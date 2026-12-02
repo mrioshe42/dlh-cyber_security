@@ -29,6 +29,19 @@
 | Metrics and wave reports | IT Security Awareness Lead | CISO (quarterly), HR Director |
 | Repeat-clicker cases | Program manager | HR Director |
 | Security investigations | SOC Manager | CISO, with Legal and HR for insider-threat content |
+| Template revise or retire | IT Security Awareness Lead (proposes) | CISO and HR Director (replacements under 6.4) |
+| Wave go/no-go | IT Security Awareness Lead | Clinical Ops, SOC, Finance, executive office, HR, as listed below |
+
+**Review cadence (proposed; CISO and HR Director to confirm)**
+
+| Review | Owner | When | Output |
+|---|---|---|---|
+| Pre-wave go/no-go | Awareness Lead | 5 business days before each wave | Written sign-off from Clinical Ops (timing, staffing), SOC (no active IR, excluded staff removed), Finance (not in month-end), executive office (SEG-F), HR (lure 4 approval on file), and microtraining gate for BEC waves (Section 3) |
+| Post-wave results | Awareness Lead | 5 business days after measurement closes | Wave report to CISO and HR Director |
+| False-positive and triage review | SOC Manager | Monthly | Triage backlog and false-positive rate |
+| Template review | Awareness Lead, with CISO and HR | Quarterly, and whenever a trigger in 6.5 fires | Keep, revise, or retire each template |
+| Exceptions log | Awareness Lead | Quarterly | Each exception with reason and approver |
+| Program metrics | Awareness Lead | Quarterly | Aggregate report to CISO and board |
 
 ## 2. Employee Segmentation
 
@@ -89,10 +102,13 @@ Every segment's consecutive waves are at least 21 days apart (the shortest gap i
 - Joint Commission accreditation dates are not in the materials. Move any wave that falls in an accreditation window.
 - Written confirmation of the executive calendar for SEG-F (wave 3).
 - HR approval of lure 4 before wave 2.
+- **BEC gate (wave 3):** SEG-E and SEG-F receive BEC only after every SEG-B and SEG-C recipient who clicked in waves 1 and 2 has completed microtraining. This follows the threat profile's rule that BEC starts only after clinical and billing staff finish microtraining on simpler lures. The Awareness Lead records the gate in the pre-wave go/no-go.
 
 ## 4. Metrics Framework
 
 **Shared definitions:** *Delivered* = unique recipients who received the simulated message after exclusions. Measurement closes seven days after each wave.
+
+**Behavior, not completion:** Success is measured by click, report, time to report, repeat clicking and BEC verification. Microtraining completion is a process control; finishing a course does not count as success. Each wave is compared with the same segment's previous wave on the same tier, so improvement shows as changed behavior.
 
 | Metric | Formula | Interval | 90-day target | 18-month target | Deteriorating result means |
 |---|---|---|---|---|---|
@@ -101,7 +117,7 @@ Every segment's consecutive waves are at least 21 days apart (the shortest gap i
 | Report rate | Unique reporters (Outlook report button, or IT logging via ext. 4-SECURITY) ÷ delivered | Per wave | 35% | 65% | Reports are not reaching the SOC. Check the report path and whether staff know it |
 | Mean time to report | Mean of (report time − delivery time), reporters within seven days | Per wave | 25 min | 10 min | Slow reporting. Shorten the path, reinforce reporting right after a click |
 | Repeat clicker rate | Employees who clicked in two consecutive targeted waves ÷ employees delivered in both | Quarterly | Baseline set; under 12% | 4% | Microtraining is not changing behavior. Triggers Level 1 review |
-| Post-simulation training completion | Clickers who finish microtraining within 72 hours ÷ clickers | Per wave | 95% | 95% | Microtraining is not reaching staff. Check access and manager availability |
+| Post-simulation training completion (process control, not success) | Clickers who finish microtraining within 72 hours ÷ clickers | Per wave | 95% | 95% | Microtraining is not reaching staff. Check access and manager availability |
 | False-positive report rate | User reports the SOC classifies as legitimate email ÷ all user reports in the month | Monthly | Baseline tracked | Manageable; not zero | Staff over-reporting, or SOC triage is overloaded. Coach on cues |
 | Finance BEC verification rate | Finance and executive recipients who verified via a known channel ÷ BEC recipients | Per wave | Baseline set | Not set in source (metrics_baseline.csv shows 80% at 12 months) | Verification is not happening on payment or document requests. Review steps with Finance |
 
@@ -122,6 +138,13 @@ A simulation result is a training event unless one of these conditions is met. A
 - Individual results go to department managers only under the four conditions in Section 6.2.
 - Simulation results never enter performance reviews, promotion, compensation or discipline.
 - A repeated simulation failure is not evidence of intent.
+
+**Decision timing (proposed; HR Director to confirm)**
+- Level 1: HR decides on coaching within five business days of the flag. If HR has not decided by then, the Program Manager escalates to the CISO, who sets a decision date.
+- Level 2: SOC and IAM open the review within two business days of the trigger. HR is involved within the same period if an individual is named.
+- Level 3: The credential exposure playbook timelines apply. HR and Legal are informed when the insider-threat review opens.
+
+**Disagreement:** HR owns the privacy boundary, so if HR and the program disagree on an individual case, HR's decision governs individual handling and disclosure. The program does not act on the disputed case until it is resolved. The disagreement and its reasons are logged and reported to the CISO at the next quarterly review.
 
 ## 6. Exclusion and Ethics Policy
 
@@ -166,6 +189,13 @@ No clinical waves in November–January. Reinforcement and microtraining may con
 | Campaign launch | CISO, after HR review |
 
 No template launches without sign-off. Prohibited themes in simulation_ethics_guidelines.md apply to every template.
+
+### 6.5 Template update and retirement (proposed; CISO and HR Director to confirm)
+
+- **Revise trigger:** a template's click rate is above the top of its benchmark range (threat profile Section 3), or its report rate is below the bottom of its range, for two consecutive uses. Revise the cues, then re-approve under 6.4.
+- **Retire trigger:** any of these: (a) recipients report the template as already known or shared; (b) the revised version still hits a revise trigger after its next use; (c) the threat profile changes so the pattern no longer matches documented healthcare attacks.
+- **Authority:** the Awareness Lead proposes and logs each revision or retirement. The CISO and HR Director approve any replacement under 6.4.
+- **Reuse:** a retired template is never reused. A revised template is not sent to the same segment within 90 days.
 
 ## Source Notes
 
