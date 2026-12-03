@@ -2,7 +2,7 @@
 
 **Owner:** IT Security Awareness Lead
 **Applies to:** LPV-01 to LPV-04 (one per template in phishing_templates.md)
-**Status:** Draft. Requires CISO and HR Director approval (simulation_ethics_guidelines.md).
+**Status:** Draft. Requires CISO and HR Director approval (simulation_ethics_guidelines.md) before wave 1.
 
 **Rules for every landing page**
 - First sentence: "This was a simulation."
@@ -45,7 +45,7 @@ Each page has the same sections: notice, why it was convincing, what to notice, 
 
 **All pages end with:** "Reporting after a click still helps the security team. You are not in trouble; this is a training moment." Report with the Outlook report button, or call ext. 4-SECURITY for urgent concerns.
 
-## 2. Microtraining (5 minutes)
+## 2. Microtraining
 
 Each module has four parts. Time: about one minute per part, plus one review question.
 
@@ -60,32 +60,40 @@ Each module has four parts. Time: about one minute per part, plus one review que
 
 ## 3. Repeat-Click Escalation
 
-"Targeted wave" means a wave that included the employee. "Consecutive" means two targeted waves in a row. Rules follow hr_privacy_rules.md and campaign plan Section 5.
+**Status:** Proposed operating procedure. The HR Director must approve it before wave 1. The timings are proposed defaults.
 
-| Stage | Trigger | Notified | Employee is told | Response |
+**Definitions**
+- *Targeted wave:* a wave that included the employee.
+- *Repeat click:* a click in two consecutive targeted waves. The platform flags it when the second wave's seven-day measurement closes.
+
+| Stage | Trigger | Steps (owner, deadline) | Employee is told | Manager is told |
 |---|---|---|---|---|
-| 0. Single click | One click | Program manager (record only) | The module and report reminder | Microtraining within 72 hours |
-| 1. Repeat click | Clicks in two consecutive targeted waves | Program manager flags to HR Director | "You clicked on two simulations in a row. This happens to many people. HR may contact you about a short coaching session." | HR decides on coaching within five business days (proposed; HR Director to confirm) |
-| 2. Coaching | HR confirms, and microtraining is incomplete at 72 hours | HR Director | Coaching is support, not discipline | Coaching session and repeat microtraining |
-| 3. Manager disclosure | All four HR conditions met: two consecutive clicks; microtraining incomplete; HR confirms; coaching purpose | Manager gets only what HR specifies, for coaching | Employee is told before the manager | Manager supports coaching time. Not a performance review |
-| Security | A campaign plan Section 5 Level 2 or 3 trigger | SOC, IAM, HR, CISO per that section | Only what HR approves | Security process, not training |
+| 0. Single click | One click | Platform assigns the Stage 0 module. Program Manager records the event | The landing page and module only | No |
+| 1. Repeat click | Repeat click flagged | (1) Program Manager forwards the case to the HR Director by case ID within 1 business day. (2) HR Director decides within 5 business days: coaching offer, or no action. (3) If coaching, HR sends the employee message within 2 business days of the decision | HR sends: "Your results from two simulation waves in a row suggest short coaching on these checks could help. Simulations are part of training. Your results are not part of your performance review. HR would like to offer you coaching support." | No |
+| 2. Coaching check | 10 business days after the employee message | HR checks whether the Stage 0 module is complete. If it is complete, HR closes the case and no one else is told. If it is not complete, HR confirms the four conditions below and tells the employee first | "Because the module is not complete, HR will tell your manager that you need coaching time. Your results will not be shared." | Only if all four conditions are met: (1) repeat click; (2) module not complete; (3) HR confirms; (4) purpose is coaching. The message says only: "HR has asked that [employee] be given time for coaching support. Details are held by HR." |
+| 3. Security | A campaign plan Section 5 Level 2 or 3 trigger | SOC Manager notifies HR the same business day. HR decides what the employee and manager are told | Only what HR approves | Only what HR approves |
 
 **Rules at every stage**
-- Managers see aggregate team data only. Individual results never reach them through reports or dashboards.
+- HR records each case: flag date, decision, messages sent, and who received them.
+- Managers never see individual click or report data. The Stage 2 message contains no results.
 - Simulation results never affect performance reviews, promotion, compensation or discipline.
-- Employees who are distressed are referred to the HR contact. No one is named publicly.
-- **Proposed, HR Director to confirm:** the employee is told before the manager is informed.
-- **To confirm:** the materials name no employee support service. Confirm one before wave 1.
+- An employee who is distressed is referred to the HR contact. No one is named publicly.
+- **Open item:** the materials name no employee support service. Name one before wave 1 and add it to the Stage 1 message.
 
-## 4. Positive Reinforcement (Correct Report)
+## 4. Positive Reinforcement
 
-**Trigger:** The employee reports a simulated message with the Outlook report button. The response must appear within 60 seconds.
-**Delivery channel:** [CONFIRM: how the platform returns this response, from the IT Security Awareness Lead]
+**Within 60 seconds of the report (automated):** The platform must return this message on the report action.
 
-> **Thank you for reporting this message.**
-> You reported a simulated [TEMPLATE_NAME] message and noticed [SPECIFIC_CUE]. That check protects patient records and payments.
-> **What happens next:** [CONFIRM: SOC result and timeline, from the SOC Manager]. No action is needed from you.
+> **Thank you. Your report was received.**
+> You reported a simulated [TEMPLATE_NAME] message. You noticed [SPECIFIC_CUE]. That is the check that protects patient records and payments.
+> You will get the security team's result within one business day.
 
-**Design rules:** automated, specific to the cue the employee acted on, short, with no points or rewards (none are in the sources), no reference to past clicks, and private to the employee.
+**Within one business day (SOC Manager, proposed):** A short email with the result. It says the message was a simulation, names the cue that mattered, and thanks the employee again.
 
+**Why this encourages reporting**
+- The cue is named, so the employee learns which check worked.
+- The result closes the loop. The post-incident review found no consistent expectation for what happens after a report.
+- It is fast and private. It never mentions past clicks, so it cannot be read as blame.
+- It uses no points or rewards, because the sources do not support them.
 
+**Open items:** the platform must support a 60-second return on the report action (IT Security Awareness Lead to confirm). The SOC Manager must approve the one-day result email's wording.
